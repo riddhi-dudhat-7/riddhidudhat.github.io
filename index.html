@@ -34,7 +34,7 @@
             <nav>
                 <ul class="nav-links">
                     <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
                     <li><a href="#experience">Experience</a></li>
                     <li>
                         <a href="tel:+4917646605575" class="cta-btn">
@@ -140,6 +140,102 @@
             </div>
         </div>
     </section>
+
+    <section id="portfolio" class="portfolio_section">
+        <h2 class="section-title">Portfolio</h2>
+        <p class="subtitle">The projects showcased in this portfolio are a limited selection provided for demonstration purposes. Additional projects I have worked on remain confidential in accordance with client agreements.</p>
+
+        <div class="border"></div>
+
+        <div class="portfolio-grid">
+            <div class="portfolio-card">
+                <div class="portfolio-img">
+                    <img src="./images/Projects/coffee-roaster-hover-img.png" alt="Coffee App">
+                </div>
+
+                <div class="portfolio-overlay">
+                    <!-- Logo -->
+                    <div class="project-logo center">
+                        <img src="./images/Projects/coffee-roaster-logo.png" alt="Project Logo">
+                    </div>
+                    <h3>World Traveler Coffee Roster</h3>
+                    <p>Full-stack web & mobile application provides delivery, pickup, and dine-in options which saves a lot of time for users.</p>
+
+                    <div class="portfolio-tags">
+                        <span>Angular</span>
+                        <span>Node</span>
+                        <span>MongoDB</span>
+                        <span>AWS</span>
+                    </div>
+                    <div>
+                        <a href="https://taglineinfotech.com/portfolio_list/coffee-roasters-mobile-application/" target="_blank" class="portfolio-btn">Learn More</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="portfolio-img">
+                    <img src="./images/Projects/synthu-hover-img.png" alt="Synthu App">
+                </div>
+
+                <div class="portfolio-overlay">
+                    <!-- Logo -->
+                    <div class="project-logo center">
+                        <img src="./images/Projects/synthu-logo.svg" alt="Project Logo">
+                    </div>
+                    <h3>Synthu</h3>
+
+
+                    <p>
+                        Angular Web Application platform where users can easily find the business that is right for them.
+                    </p>
+
+
+                    <div class="portfolio-tags">
+                        <span>Angular</span>
+                        <span>Google Cloud Firestore</span>
+
+                        <span>User role management</span>
+
+                    </div>
+                    <div>
+                        <a href="https://taglineinfotech.com/portfolio_list/synthu/" target="_blank" class="portfolio-btn">Learn More</a>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="portfolio-img">
+                    <img src="./images/Projects/promprep-hover-img.png" alt="PromoP Prep">
+                </div>
+
+                <div class="portfolio-overlay">
+                    <!-- Logo -->
+                    <div class="project-logo center">
+                        <img src="./images/Projects/promoprep-white-logo.png" alt="Project Logo">
+                    </div>
+                    <h3>Promoprep</h3>
+                    <p>React Web Application for marketing calendar management solution where users can use this centralized platform to plan, share, and execute promotional activities quickly.</p>
+
+                    <div class="portfolio-tags">
+                        <span>AngularJs</span>
+                        <span>Node</span>
+                        <span>MySQL</span>
+                        <span>MongoDB</span>
+                    </div>
+                    <div>
+                        <a href="https://taglineinfotech.com/portfolio_list/marketing-calendar-app-promoprep-portfolio/" target="_blank" class="portfolio-btn">Learn More</a>
+                        <a href="https://promoprep.com/" target="_blank" class="portfolio-btn">Live Demo</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
 
     <section id="experience">
         <div class="container">
@@ -290,7 +386,19 @@
         });
     </script>
 
-
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <a href="#" class="close">&times;</a>
+            <h2>Full Details</h2>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet facilisis urna.
+                Praesent ultricies eros sit amet eros placerat, ac efficitur ex tempus. Integer fermentum,
+                sapien ut cursus fermentum, felis sapien feugiat libero, eget sollicitudin justo orci at nunc.
+                Fusce at felis eget nisi sodales faucibus. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+        </div>
+    </div>
 </body>
 
 </html>
